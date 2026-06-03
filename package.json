@@ -29,7 +29,7 @@
     "react-dom": "^16.4.1"
   },
   "devDependencies": {
-    "nwb": "0.22.x"
+    "nwb": "0.25.x"
   },
   "author": "Viktor Liegostaiev",
   "homepage": "https://vikliegostaiev.github.io/react-page-scroller/",
