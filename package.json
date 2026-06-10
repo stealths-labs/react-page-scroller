@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "babel-polyfill": "^6.26.0",
-    "gh-pages": "^1.1.0",
+    "gh-pages": "^5.0.0",
     "lodash": "^4.17.10",
     "prop-types": "^15.6.2",
     "react": "^16.4.1",
@@ -29,7 +29,7 @@
     "react-dom": "^16.4.1"
   },
   "devDependencies": {
-    "nwb": "0.22.x"
+    "nwb": "0.25.x"
   },
   "author": "Viktor Liegostaiev",
   "homepage": "https://vikliegostaiev.github.io/react-page-scroller/",
